@@ -1,4 +1,3 @@
-# Page Structure
 All pages should contain an `includes()` statement referencing the `setup.php` file, located at `virtualdream.live/src/setup.php`. This file enables functionality for a lot of core features, such as stickers and malware, and serving correct domain-relative links. As sites are served from the `virtualdream.live/sites/` directory, this should usually be `include('../../src/setup.php');` but can be adjusted as required.
 
 Sites are welcome to use any method of styling the developer feels like at the time, be it inline, using <style> tags, or separate stylesheets.
