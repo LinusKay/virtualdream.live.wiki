@@ -31,3 +31,24 @@ Typically, pages will have their assets structured as below, with a main `src` d
 ```
 
 Alternatively, assets can be pulled from the global assets directory, either locally or via a HTTP reference, eg: `https://assets.virtualdream.live/img/coolImage.jpg`. This directory contains many files that are references multiple times across the domain.
+
+# Additional Special Features
+Multiple additional customisation options are available to page owners. These variables **must be called before** `setup.php` is included. 
+
+## Custom Cursor
+Users can set custom cursors on their pages by specifying an image file to use with the `cursorCustom` variable.
+```php
+<?php
+    $cursorCustom = "src/img/hand-point-export.png";
+    include('../../setup.php');
+?>
+```
+
+## Cursor Follower
+Users can set an image to follow the cursor position using the `cursorFollow` variable. 
+```php
+<?php
+    $cursorFollow = "src/img/3dfunk.gif";
+    include('../../setup.php');
+?>
+```
